@@ -1,0 +1,1331 @@
+INFO:     Started server process [103476]
+INFO:     Waiting for application startup.
+2026-04-14 21:59:19,887 [INFO] main: Database initialized
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:12790 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12790 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 7290) - "WebSocket /ws/logs" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:12790 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 12755) - "WebSocket /ws/logs" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:12790 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6578 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12764 - "GET /api/health HTTP/1.1" 200 OK
+2026-04-14 21:59:21,349 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:21,410 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:21,438 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:21,438 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:21,525 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:21,542 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:5644 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6578 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:21,657 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:21,690 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:21,764 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,062 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,067 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,105 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12790 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 21:59:22,487 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,488 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,667 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,670 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,774 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,780 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,795 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,812 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,937 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:22,941 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:23,023 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:7869 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12790 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6578 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:23,355 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 21:59:23,363 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:23,408 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:13598 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:29,906 [ERROR] services.ca_listener: CA listener error
+Traceback (most recent call last):
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\ca_listener.py", line 29, in listen_loop
+    await _process_message(raw)
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\ca_listener.py", line 119, in _process_message
+    await handle_new_ca(message)
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\trade_engine.py", line 238, in handle_new_ca
+    await _handle_ca_inner(ca, chain, raw_message)
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\trade_engine.py", line 288, in _handle_ca_inner
+    if prev_closed.scalar_one_or_none():
+  File "C:\Users\chais\AppData\Local\Programs\Python\Python310\lib\site-packages\sqlalchemy\engine\result.py", line 1487, in scalar_one_or_none
+    return self._only_one_row(
+  File "C:\Users\chais\AppData\Local\Programs\Python\Python310\lib\site-packages\sqlalchemy\engine\result.py", line 805, in _only_one_row
+    raise exc.MultipleResultsFound(
+sqlalchemy.exc.MultipleResultsFound: Multiple rows were found when one or none was required
+INFO:     127.0.0.1:13598 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14500 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:34,136 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:34,143 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:34,325 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 21:59:34,380 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:34,685 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:34,690 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:14500 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14500 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14500 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 21:59:37,459 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:37,469 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:37,474 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:37,642 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 21:59:37,816 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:13598 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:38,053 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:14500 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14500 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14500 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14500 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13598 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14500 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:44,393 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:44,416 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:44,418 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:44,450 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:44,592 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:44,620 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 21:59:45,848 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:46,152 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:46,152 [INFO] services.ave_client: sell RPC [https://bsc-dataseed1.binance.]: ca=0x6d70ab14d3 balance_raw=125186553799714000000000 decimals=18 balance=125186.5538
+2026-04-14 21:59:46,152 [INFO] services.ave_client: sell in_amount_raw=125186553799714000000000 token_dec=18 token_amount=122680.83885758877 chain_raw=125186553799714000000000
+2026-04-14 21:59:46,673 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:47,771 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:47,771 [INFO] services.ave_client: ERC20 allowance: 0 (need 125186553799714000000000) token=0x6d70ab14 spender=0x5c952063
+INFO:     127.0.0.1:11393 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11393 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:48,823 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:48,827 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:48,986 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:49,003 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 21:59:49,039 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:49,293 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:49,294 [INFO] services.ave_client: alloc nonce=1175 chain=56 (chain=1175 local_prev=-1)
+2026-04-14 21:59:50,341 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:50,640 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:50,641 [INFO] services.ave_client: RPC nonce=1175 gasPrice=1000000000 (1.00Gwei) chain=56 addr=0xAc70764F... [AVE广播]
+2026-04-14 21:59:50,644 [INFO] services.ave_client: Sending approve tx: token=0x6d70ab14 spender=0x5c952063 chain=56 gasPrice=1.00Gwei
+2026-04-14 21:59:51,704 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:51,704 [INFO] services.ave_client: approve tx submitted: 0x6e3b1c18c72875cbec65c5957486f288f267ae6d9ae29dd8a7a900ffc92ced6f
+2026-04-14 21:59:51,705 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:51,705 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11029 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2214 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11393 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8892 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11393 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:52,482 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:52,513 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 21:59:52,678 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 21:59:52,700 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:11029 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11393 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2214 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8892 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:53,041 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:2214 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:53,107 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 21:59:54,750 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:54,750 [INFO] services.ave_client: approve confirmed: 0x6e3b1c18c72875cbec65c5957486f288f267ae6d9ae29dd8a7a900ffc92ced6f
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 21:59:55,961 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/createEvmTx "HTTP/1.1 200 OK"
+2026-04-14 21:59:55,961 [INFO] services.ave_client: calldata spender 补充 approve 候选: ['0x0000000000000000000000000000000000000020', '0x000000000000000000001a82606e160d3076d400', '0x0000000000000000000000000004d152c68ed935', '0x0000000000000000000000000000000000000001', '0x000000000000000000000000000000000000003c', '0x69aaaff7419fd2ce58079f05ff06b2ff66d446d2', '0x0000000000000000000000000000000000000180', '0x00000000000000000000000000000000000001a0', '0x00000000000000000000000000000000000001c0', '0x00000000000000000000000000000000000000c0']
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 21:59:56,984 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 21:59:57,981 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10411 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:58,789 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:10411 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 21:59:59,061 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:10411 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 21:59:59,986 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 21:59:59,986 [INFO] services.ave_client: native price bsc: 619.68 USD (via AVE)
+2026-04-14 21:59:59,989 [INFO] services.ave_client: BNB fallback: USDT余额 0.6684U < 需要 2.0U，切换BNB: 0.003227 BNB (≈2.0U @ 619.68)
+2026-04-14 22:00:00,083 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:00,470 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:00,948 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/createEvmTx "HTTP/1.1 200 OK"
+2026-04-14 22:00:01,169 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:10411 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10411 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:02,195 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:02,804 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/createEvmTx "HTTP/1.1 200 OK"
+2026-04-14 22:00:02,804 [INFO] services.ave_client: createEvmTx txContent keys=['data', 'to', 'value'] gas_in_content=None
+INFO:     127.0.0.1:10411 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10411 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12478 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10411 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12478 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:03,358 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:03,649 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:03,703 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:03,895 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:00:03,901 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:03,910 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:04,163 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:04,188 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:04,189 [INFO] services.ave_client: alloc nonce=1176 chain=56 (chain=1176 local_prev=-1)
+2026-04-14 22:00:05,293 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:05,610 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:05,610 [INFO] services.ave_client: RPC nonce=1176 gasPrice=60000000 (0.06Gwei) chain=56 addr=0xAc70764F... [直接广播]
+2026-04-14 22:00:05,614 [INFO] services.ave_client: signing EVM tx: to=0xd36b6d646AC6E23672e9EeDEC558164c7f2D6DeB value=3227492895709591 gas=500000 gasPrice=60000000 nonce=1176 chain=56
+2026-04-14 22:00:05,655 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:05,656 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:00:06,772 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:06,773 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:06,775 [INFO] services.ave_client: 直接广播已发送: txHash=0x6da0419267e2cb6d81b2393b52a11b4e7c236c97f8e901c8c3bf70c8b5ffd69b，等待链上确认...
+INFO:     127.0.0.1:10985 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:07,268 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:07,277 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:07,396 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:00:07,462 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:07,787 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:07,832 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:07,888 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:08,868 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:10985 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:00:09,171 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:09,172 [INFO] services.ave_client: alloc nonce=1177 chain=56 (chain=1177 local_prev=-1)
+2026-04-14 22:00:10,158 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:10,442 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:10,443 [INFO] services.ave_client: RPC nonce=1177 gasPrice=60000000 (0.06Gwei) chain=56 addr=0xAc70764F... [直接广播]
+2026-04-14 22:00:10,445 [INFO] services.ave_client: signing EVM tx: to=0xd36b6d646AC6E23672e9EeDEC558164c7f2D6DeB value=0 gas=500000 gasPrice=60000000 nonce=1177 chain=56
+2026-04-14 22:00:11,440 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:11,440 [INFO] services.ave_client: 直接广播确认成功: txHash=0x6da0419267e2cb6d81b2393b52a11b4e7c236c97f8e901c8c3bf70c8b5ffd69b
+2026-04-14 22:00:11,443 [INFO] services.ave_client: EVM buy success: 0x2a36cfdbe23d8412ee6be22339990dcc192b7777 tx=0x6da0419267e2cb6d81b2393b52a11b4e7c236c97f8e901c8c3bf70c8b5ffd69b token_amount=418517.01818570384 decimals=18
+2026-04-14 22:00:11,532 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:11,533 [INFO] services.ave_client: 直接广播已发送: txHash=0x7b886930e36d80c5d6bc18f3d3e738f8153956844ea91cccb1c3e4140c5fe2e9，等待链上确认...
+INFO:     127.0.0.1:10985 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3336 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8749 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3336 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3336 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:12,071 [ERROR] services.ca_listener: CA listener error
+Traceback (most recent call last):
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\ca_listener.py", line 29, in listen_loop
+    await _process_message(raw)
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\ca_listener.py", line 119, in _process_message
+    await handle_new_ca(message)
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\trade_engine.py", line 238, in handle_new_ca
+    await _handle_ca_inner(ca, chain, raw_message)
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\trade_engine.py", line 288, in _handle_ca_inner
+    if prev_closed.scalar_one_or_none():
+  File "C:\Users\chais\AppData\Local\Programs\Python\Python310\lib\site-packages\sqlalchemy\engine\result.py", line 1487, in scalar_one_or_none
+    return self._only_one_row(
+  File "C:\Users\chais\AppData\Local\Programs\Python\Python310\lib\site-packages\sqlalchemy\engine\result.py", line 805, in _only_one_row
+    raise exc.MultipleResultsFound(
+sqlalchemy.exc.MultipleResultsFound: Multiple rows were found when one or none was required
+INFO:     127.0.0.1:3336 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8749 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3336 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:13,067 [INFO] services.ave_data_client: AVE data API error /token/holders: ConnectError: 
+2026-04-14 22:00:13,094 [INFO] services.ave_data_client: AVE data API error /token/kline: ConnectError: 
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:13,108 [INFO] services.ave_data_client: AVE data API error /token/kline: ConnectError: 
+2026-04-14 22:00:13,215 [INFO] services.ave_data_client: AVE data API error /token/base_info: ConnectError: 
+2026-04-14 22:00:13,283 [INFO] services.ave_data_client: AVE token cached: 0x2a36cfdbe23d8412ee6be22339990dcc192b7777 name= symbol=
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:15,548 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:15,549 [INFO] services.ave_client: 直接广播确认成功: txHash=0x7b886930e36d80c5d6bc18f3d3e738f8153956844ea91cccb1c3e4140c5fe2e9
+2026-04-14 22:00:15,553 [INFO] services.ave_client: EVM sell success (100%): 0x6d70ab14d365d905078cca2bc0b8f89d695c4444 tx=0x7b886930e36d80c5d6bc18f3d3e738f8153956844ea91cccb1c3e4140c5fe2e9 received=0.002745BSC @ 619.7USD = 1.7010USDT
+2026-04-14 22:00:15,553 [INFO] services.ave_client: EVM sell success: 0x6d70ab14d365d905078cca2bc0b8f89d695c4444 tx=0x7b886930e36d80c5d6bc18f3d3e738f8153956844ea91cccb1c3e4140c5fe2e9 usdt_received=1.7010400129618388 sold_ratio=1.0
+2026-04-14 22:00:15,633 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:16,645 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:17,642 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:3336 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3336 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3336 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11219 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5677 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:18,777 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:18,794 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:18,955 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:00:18,957 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:19,288 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:19,386 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5677 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11219 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:22,293 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:22,336 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:22,497 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:00:22,515 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:22,827 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:22,863 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10985 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11219 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5677 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5677 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5677 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:28,991 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:29,023 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:29,058 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:29,060 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:29,066 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:29,105 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:5677 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:00:30,025 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:30,147 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:30,158 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:30,189 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:30,329 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:30,451 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:30,460 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:30,502 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:5677 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7658 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5677 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5677 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5677 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5677 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7658 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6885 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:33,738 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:33,748 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:33,944 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:00:33,952 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:34,308 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:34,344 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:00:37,295 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:37,314 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:37,516 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:37,836 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:37,842 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:00:37,845 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14174 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14174 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14988 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14174 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:48,848 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:48,874 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:49,070 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:00:49,082 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:49,374 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:49,468 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:14988 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 22:00:50,869 [INFO] httpx: HTTP Request: GET https://hodlo.ai/api/v1/token-data/today-ca-senders-rank?rise_threshold=0.2 "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:14988 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9884 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1538 - "GET /api/config HTTP/1.1" 200 OK
+2026-04-14 22:00:51,857 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:51,893 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:51,894 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:51,931 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:51,932 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:00:51,932 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:14174 - "GET /api/analytics/leaderboard_proxy?rise_threshold=0.2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14174 - "GET /api/analytics/leaderboard_history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1538 - "GET /api/analytics/follow_traders HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1538 - "GET /api/config HTTP/1.1" 200 OK
+2026-04-14 22:00:52,349 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:52,376 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:00:52,518 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:00:52,528 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:52,846 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:00:52,906 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:14988 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 22:00:52,930 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:14174 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14988 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1538 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1538 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:00:53,236 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:1538 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1538 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1538 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1538 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4109 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10056 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:03,794 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:03,798 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:03,958 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:01:03,965 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:04,341 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:04,345 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 22:01:04,488 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:04,535 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:04,542 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:04,587 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:04,778 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:04,832 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:04,838 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:04,906 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9869 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9869 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9869 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9869 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:15,791 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:15,840 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,033 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,038 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,119 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,144 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,172 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,180 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,190 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,306 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,331 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:16,384 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:5629 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5629 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9869 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:18,583 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:18,624 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:18,830 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:18,835 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9869 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:19,125 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:19,191 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5629 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9869 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:01:24,682 [ERROR] services.ca_listener: CA listener error
+Traceback (most recent call last):
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\ca_listener.py", line 29, in listen_loop
+    await _process_message(raw)
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\ca_listener.py", line 119, in _process_message
+    await handle_new_ca(message)
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\trade_engine.py", line 238, in handle_new_ca
+    await _handle_ca_inner(ca, chain, raw_message)
+  File "E:\BaiduNetdiskWorkspace\2026\holdo.ai\自动交易\meme-trader\backend\services\trade_engine.py", line 288, in _handle_ca_inner
+    if prev_closed.scalar_one_or_none():
+  File "C:\Users\chais\AppData\Local\Programs\Python\Python310\lib\site-packages\sqlalchemy\engine\result.py", line 1487, in scalar_one_or_none
+    return self._only_one_row(
+  File "C:\Users\chais\AppData\Local\Programs\Python\Python310\lib\site-packages\sqlalchemy\engine\result.py", line 805, in _only_one_row
+    raise exc.MultipleResultsFound(
+sqlalchemy.exc.MultipleResultsFound: Multiple rows were found when one or none was required
+INFO:     127.0.0.1:5629 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9869 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:25,467 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:25,510 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:25,684 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:01:25,714 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:26,018 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:26,066 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:10141 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:27,828 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:28,144 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1276 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1276 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10141 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1276 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3850 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:33,671 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:33,731 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:33,854 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:33,887 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:01:34,175 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:34,264 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:01:37,136 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:37,195 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:37,340 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:01:37,375 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:37,706 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:37,752 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3850 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3850 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:01:39,398 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:39,426 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:39,434 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:39,465 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:39,466 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:39,500 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:01:40,478 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:40,480 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:40,517 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:40,539 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:40,767 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:40,797 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:40,814 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:40,837 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:3190 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3850 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2684 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3190 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3850 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3850 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3850 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3850 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:48,671 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:48,696 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:48,872 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:01:48,877 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:49,194 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:01:49,234 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9189 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:3850 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2807 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:52,316 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:52,340 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:52,453 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:01:52,524 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:01:52,866 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:2671 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2807 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:01:52,918 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:3850 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9189 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2807 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11465 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11465 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11465 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11465 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11465 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:02,193 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:02,228 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:02,245 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:02,395 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:02,423 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:02,466 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:11465 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11465 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+2026-04-14 22:02:03,288 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:6830 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1665 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11465 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:03,597 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:03,602 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:03,756 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:03,791 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:03,894 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:02:03,904 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:03,905 [INFO] services.ave_client: sell RPC [https://bsc-dataseed1.binance.]: ca=0x2a36cfdbe2 balance_raw=391289620776861043657830 decimals=18 balance=391289.6208
+2026-04-14 22:02:03,905 [INFO] services.ave_client: sell in_amount_raw=391289620776861043657830 token_dec=18 token_amount=418517.01818570384 chain_raw=391289620776861043657830
+2026-04-14 22:02:03,990 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:04,299 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:04,349 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:2671 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 22:02:04,376 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:05,310 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:05,310 [INFO] services.ave_client: ERC20 allowance: 0 (need 391289620776861043657830) token=0x2a36cfdb spender=0xd36b6d64
+INFO:     127.0.0.1:2671 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:02:06,340 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:06,814 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:06,818 [INFO] services.ave_client: alloc nonce=1178 chain=56 (chain=1178 local_prev=1177)
+2026-04-14 22:02:07,769 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:08,041 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:08,041 [INFO] services.ave_client: RPC nonce=1178 gasPrice=1000000000 (1.00Gwei) chain=56 addr=0xAc70764F... [AVE广播]
+2026-04-14 22:02:08,042 [INFO] services.ave_client: Sending approve tx: token=0x2a36cfdb spender=0xd36b6d64 chain=56 gasPrice=1.00Gwei
+2026-04-14 22:02:09,104 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:09,104 [INFO] services.ave_client: approve tx submitted: 0xce6be20c93391d77e1aa2561506aca9f3d79c902e750aeb574c4406b95b99402
+INFO:     127.0.0.1:1665 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11465 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:09,500 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:09,555 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:09,705 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:09,735 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:02:10,017 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:10,105 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:2671 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 22:02:12,153 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:12,154 [INFO] services.ave_client: approve confirmed: 0xce6be20c93391d77e1aa2561506aca9f3d79c902e750aeb574c4406b95b99402
+INFO:     127.0.0.1:11465 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1665 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11465 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1665 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:13,295 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/createEvmTx "HTTP/1.1 200 OK"
+2026-04-14 22:02:13,297 [INFO] services.ave_client: calldata spender 补充 approve 候选: ['0x0000000000000000000000000000000000000020', '0x0000000000000000000052dbda541b4b1d8e0c66', '0x000000000000000000000000000848b4c1d5ff2f', '0x0000000000000000000000000000000000000001', '0x000000000000000000000000000000000000003c', '0x69aaaff7419fd2ce58079f05ff06b2ff66d446d2', '0x0000000000000000000000000000000000000180', '0x00000000000000000000000000000000000001a0', '0x00000000000000000000000000000000000001c0', '0xe2ce6ab80874fa9fa2aae65d277dd6b8e65c9de0', '0x00000000000000000000000000000000000000c0']
+2026-04-14 22:02:14,321 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:2671 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1665 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:15,255 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:16,190 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:17,209 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:11465 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+2026-04-14 22:02:18,212 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:2671 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1665 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:18,640 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:18,693 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:18,814 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:02:18,906 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:19,163 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:19,274 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:19,274 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12893 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 22:02:20,219 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12893 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:02:21,249 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:2671 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1665 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:22,220 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:22,287 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:22,424 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:22,459 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:22,460 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:02:22,755 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:22,843 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12893 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1665 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:23,376 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:23,649 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:23,650 [INFO] services.ave_client: 为内层spender 0xe2ce6ab80874fa9fa2aae65d277dd6b8e65c9de0 补充 approve token=0x2a36cfdbe23d8412ee
+2026-04-14 22:02:24,669 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:24,669 [INFO] services.ave_client: ERC20 allowance: 0 (need 391289620776861043657830) token=0x2a36cfdb spender=0xe2ce6ab8
+INFO:     127.0.0.1:12893 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:02:25,617 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:25,888 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:25,889 [INFO] services.ave_client: alloc nonce=1179 chain=56 (chain=1179 local_prev=1178)
+2026-04-14 22:02:26,932 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:27,229 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:27,230 [INFO] services.ave_client: RPC nonce=1179 gasPrice=1000000000 (1.00Gwei) chain=56 addr=0xAc70764F... [AVE广播]
+2026-04-14 22:02:27,233 [INFO] services.ave_client: Sending approve tx: token=0x2a36cfdb spender=0xe2ce6ab8 chain=56 gasPrice=1.00Gwei
+2026-04-14 22:02:28,184 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:28,185 [INFO] services.ave_client: approve tx submitted: 0xe56006941737a67347df1ea5afd44f2a0f2c57495198db0a269324337fd573b5
+INFO:     127.0.0.1:14771 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:02:31,234 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:31,234 [INFO] services.ave_client: approve confirmed: 0xe56006941737a67347df1ea5afd44f2a0f2c57495198db0a269324337fd573b5
+INFO:     127.0.0.1:2671 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:32,167 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:32,170 [INFO] services.ave_client: 内层 approve 完成，重新构造卖出交易: ca=0x2a36cfdbe23d84
+INFO:     127.0.0.1:2671 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2671 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14771 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:33,338 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/createEvmTx "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:8782 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:33,692 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:33,745 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:33,869 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:02:33,957 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:34,212 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:34,313 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12893 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 22:02:34,392 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:34,700 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:34,701 [INFO] services.ave_client: alloc nonce=1180 chain=56 (chain=1180 local_prev=-1)
+2026-04-14 22:02:35,738 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:36,036 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:36,037 [INFO] services.ave_client: RPC nonce=1180 gasPrice=60000000 (0.06Gwei) chain=56 addr=0xAc70764F... [直接广播]
+2026-04-14 22:02:36,039 [INFO] services.ave_client: signing EVM tx: to=0xd36b6d646AC6E23672e9EeDEC558164c7f2D6DeB value=0 gas=500000 gasPrice=60000000 nonce=1180 chain=56
+INFO:     127.0.0.1:12893 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:02:37,049 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:37,050 [INFO] services.ave_client: 直接广播已发送: txHash=0x613efd8210bebc8785a46fa1584f725f20d8cad2eeb352455f1330927edc5390，等待链上确认...
+2026-04-14 22:02:37,152 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:37,249 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:37,396 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:02:37,426 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:37,683 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:37,825 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12893 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:41,055 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:41,055 [INFO] services.ave_client: 直接广播确认成功: txHash=0x613efd8210bebc8785a46fa1584f725f20d8cad2eeb352455f1330927edc5390
+INFO:     127.0.0.1:5644 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:02:42,404 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:42,404 [INFO] services.ave_client: native price bsc: 619.66 USD (via AVE)
+2026-04-14 22:02:42,406 [INFO] services.ave_client: EVM sell success (100%): 0x2a36cfdbe23d8412ee6be22339990dcc192b7777 tx=0x613efd8210bebc8785a46fa1584f725f20d8cad2eeb352455f1330927edc5390 received=0.005156BSC @ 619.7USD = 3.1952USDT
+2026-04-14 22:02:42,407 [INFO] services.ave_client: EVM sell success: 0x2a36cfdbe23d8412ee6be22339990dcc192b7777 tx=0x613efd8210bebc8785a46fa1584f725f20d8cad2eeb352455f1330927edc5390 usdt_received=3.195158675302848 sold_ratio=1.0
+INFO:     127.0.0.1:8082 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:43,405 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:44,352 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:5644 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10810 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:48,821 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:48,830 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:48,953 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:48,982 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:02:49,368 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:49,374 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12893 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10810 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:52,240 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:52,292 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:52,419 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:02:52,489 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:02:52,822 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:52,842 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12893 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12893 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8082 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10810 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:02:55,684 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:55,738 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:55,893 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:55,933 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:55,972 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:02:56,634 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:56,731 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:56,833 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:56,908 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:56,936 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:56,966 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:57,019 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:57,105 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:57,210 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:02:57,253 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:5644 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10810 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10810 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10810 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10810 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10810 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10810 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14067 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:03:03,725 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:03,749 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:03,894 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:03:03,966 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:04,299 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:04,322 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:5644 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:03:07,316 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:07,322 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:07,488 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:03:07,532 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:07,833 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:07,882 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:5644 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+2026-04-14 22:03:18,573 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:18,638 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:18,793 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:03:18,804 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:03:18,818 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:03:18,823 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:18,983 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:03:19,022 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:03:19,046 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:03:19,107 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:19,202 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:8895 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1892 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:03:22,159 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:22,228 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:22,338 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:03:22,411 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:22,694 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:1970 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1892 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1970 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:03:22,784 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:8895 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/pnl_series?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/ca_leaderboard?period=today&sort_by=pnl&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1970 - "GET /api/analytics/chain_distribution?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/ca_feed?page=1&page_size=30&days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1892 - "GET /api/analytics/funnel?days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1970 - "GET /api/trades/history?limit=50&offset=0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/analytics/sender_leaderboard?limit=50&sort_by=total_pushed&days=7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1970 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4601 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1892 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5644 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1892 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:03:23,669 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:23,748 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:23,843 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:03:23,940 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:1892 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:03:24,238 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:24,289 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:8895 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:03:26,696 [INFO] httpx: HTTP Request: GET https://hodlo.ai/api/v1/token-data/community-win-rate-rank?rise_threshold=0.2&sort_by=today "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:7678 - "GET /api/analytics/community_leaderboard_proxy?rise_threshold=0.2&sort_by=today HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/analytics/follow_traders HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:03:30,370 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:30,371 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:30,372 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:30,423 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:30,461 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:30,646 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:30,647 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:30,648 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:7678 - "GET /api/config HTTP/1.1" 200 OK
+2026-04-14 22:03:30,713 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:30,767 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11640 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7678 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:03:33,642 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:7678 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/ai/config HTTP/1.1" 200 OK
+2026-04-14 22:03:33,715 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:33,868 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:33,895 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:03:34,168 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:34,219 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:8895 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:03:37,223 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:37,298 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:37,392 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:03:37,516 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:37,807 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:37,848 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:8895 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:03:42,055 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:03:42,077 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:03:42,284 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:03:42,321 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4865 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11057 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:03:43,355 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:8895 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11057 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11057 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:03:48,615 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:48,686 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:48,845 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:03:48,890 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:49,203 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:49,219 [INFO] httpx: HTTP Request: GET https://hodlo.ai/api/v1/token-data/today-ca-senders-rank?rise_threshold=0.2 "HTTP/1.1 200 OK"
+2026-04-14 22:03:49,247 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:13474 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/leaderboard_proxy?rise_threshold=0.2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/leaderboard_history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/follow_traders HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11057 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:03:52,206 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:52,247 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:52,420 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:03:52,449 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:03:52,733 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:03:52,831 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:8895 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:11057 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8895 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1899 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1899 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1899 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14294 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:04:03,651 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:03,730 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:03,861 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:04:03,871 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:04,175 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:04,267 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:13474 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 22:04:04,694 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:04,724 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:04,772 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:04,807 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:05,021 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:05,739 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:05,743 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:05,748 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:05,842 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:13474 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:04:05,960 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:06,009 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:06,042 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:06,053 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:06,144 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:06,233 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:04:07,228 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:07,296 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:07,403 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:04:07,468 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:07,843 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:07,854 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:13474 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1651 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1651 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:04:18,687 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:18,692 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:18,857 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:04:18,898 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:19,240 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:19,244 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:1651 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1651 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:04:22,302 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:22,308 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:22,505 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:22,855 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:22,859 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:22,863 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:1651 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1651 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:13474 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:04:27,602 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:27,619 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:27,620 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:27,631 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:27,635 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4865 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6616 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6616 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2838 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12259 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:04:33,820 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:33,884 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:34,001 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:04:34,090 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:34,442 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:34,445 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4865 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:04:37,224 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:37,240 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:37,414 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:04:37,453 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:37,779 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:37,792 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4865 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:04:39,056 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:39,064 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:39,065 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:39,072 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:39,073 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:39,353 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:39,362 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:39,364 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:39,379 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:39,382 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:10733 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10733 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4865 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12409 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12409 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:04:48,727 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:48,844 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:04:48,898 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:48,946 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:49,282 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:49,293 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4536 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+2026-04-14 22:04:50,609 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:50,621 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:50,630 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:50,818 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12409 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1926 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:04:52,080 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:04:52,180 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:52,245 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:52,443 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:04:52,785 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:04:52,798 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:04:52,802 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4536 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1926 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12409 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14066 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14066 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14066 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14066 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:1276 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:05:03,719 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:03,725 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:03,866 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:03,901 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:05:04,277 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:04,279 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4536 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+2026-04-14 22:05:07,258 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:07,261 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:07,476 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:07,648 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:05:07,809 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:07,812 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4536 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4230 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5121 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4230 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4230 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:05:13,290 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:05:13,328 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:05:13,371 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:05:13,586 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:05:13,627 [INFO] httpx: HTTP Request: POST https://bot-api.ave.ai/v1/thirdParty/chainWallet/getAmountOut "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,399 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,402 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,414 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,658 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,681 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,696 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,701 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,717 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,962 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:14,988 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4230 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4230 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5121 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:05:18,751 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:18,762 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:18,949 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:05:18,956 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:05:19,307 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:19,327 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12641 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4230 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5121 - "GET /api/positions HTTP/1.1" 200 OK
+2026-04-14 22:05:22,348 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:22,385 [INFO] httpx: HTTP Request: POST https://ethereum-rpc.publicnode.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:22,546 [INFO] httpx: HTTP Request: POST https://rpc.xlayer.tech "HTTP/1.1 200 OK"
+2026-04-14 22:05:22,572 [INFO] httpx: HTTP Request: POST https://api.mainnet-beta.solana.com "HTTP/1.1 200 OK"
+2026-04-14 22:05:22,915 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+2026-04-14 22:05:22,915 [INFO] httpx: HTTP Request: POST https://bsc-dataseed1.binance.org "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:12641 - "GET /api/analytics/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4230 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:12641 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/trades/stats?period=all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5121 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5121 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4536 - "GET /api/analytics/recent_signals?limit=60 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5121 - "GET /api/positions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:5121 - "GET /api/analytics/signal_overview?period=day HTTP/1.1" 200 OK
