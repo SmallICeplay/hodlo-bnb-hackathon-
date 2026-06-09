@@ -1,4 +1,4 @@
-# Hodlo.AI Meme Trader
+# Hodlo.AI Meme Trader 
 
 > **社区信号驱动的全自动 Meme 币交易机器人** — 聚合多个 Alpha 社群的实时喊单信号，用算法过滤噪音，毫秒级上链执行。
 
@@ -234,5 +234,6 @@ frontend/src/
 #   c o m m u n i t y - m e m e - t r a d e r - o k x 
  
  
-#   h o d l o - s o l o n a - h a c k a t h o n  
+#   h o d l o - s o l o n a - h a c k a t h o n 
+ 
  
